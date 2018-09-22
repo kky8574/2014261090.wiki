@@ -1,1 +1,0 @@
-http://rstudio-pubs-static.s3.amazonaws.com/52798_5cfd05b01e574668b1a4093a94f27434.html
